@@ -2,12 +2,17 @@
 
 **Explore clear thinking in AI-assisted software development.**
 
-For software engineers and ai practitioners.
+For software engineers and AI practitioners.
 
 ## How it works
 
-```text
-Landing page → assessment → optional Lambda submission
+```mermaid
+flowchart TD
+    A[Landing page] --> B[Assessment]
+    B --> C{Submit?}
+    C -->|Local preview| D[Review locally]
+    C -->|Configured endpoint| E[AWS Lambda]
+    E --> F[DynamoDB]
 ```
 
 > Static preview does not require a deployed backend.

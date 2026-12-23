@@ -1,5 +1,17 @@
 # Think From Zero
 
+**Explore clear thinking in AI-assisted software development.**
+
+For software engineers and ai practitioners.
+
+## How it works
+
+```text
+Landing page → assessment → optional Lambda submission
+```
+
+> Static preview does not require a deployed backend.
+
 A static website exploring clear thinking in an AI-assisted development workflow, with an assessment interface and an AWS Lambda submission handler.
 
 ## 🧭 Explore
@@ -29,3 +41,7 @@ Configure your own Lambda endpoint and DynamoDB table; the handler reads `DYNAMO
 ## License
 
 Original code is provided under the [MIT license](LICENSE). Third-party components and media retain their own licenses and rights.
+
+---
+
+Explore more AI and engineering projects on [Bibhash Biswas's GitHub profile](https://github.com/bivasb).
